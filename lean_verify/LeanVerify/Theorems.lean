@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms platypus_oddity_adapter_reentrancy_blocked
+#print axioms platypus_oddity_adapter_underpaid_rejected
+#print axioms platypus_oddity_adapter_zero_owner_rejected
+#print axioms platypus_oddity_adapter_mint_preserves_cap
+#print axioms platypus_oddity_adapter_mint_conserves_supply_diff
+end LeanVerify
